@@ -1,0 +1,29 @@
+.fg-img{
+    border: 1px solid red;
+}
+
+figure.fg-img{
+    width:50%;
+    
+}
+
+figure.fg-img img{
+    width:100%;
+}
+
+figure:nth-of-type(3n).fg-img img{
+    width:80%;
+}
+
+[id]{
+    color:blue;
+}
+
+#t{
+    color: chartreuse;
+}
+
+
+#promotii>article:first-of-type~article  {
+    border:1px solid blue;
+}
